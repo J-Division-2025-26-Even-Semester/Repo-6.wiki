@@ -7,4 +7,4 @@ Design a semi-automatic cloth folding machine, which is able to fold clothes nea
 
 
 Problem Definition1.3
-Design a semi-automatic cloth folding machine that can receive a cloth, align it properly, perform sequential folding operations, and deliver neatly folded clothes. The system should include a simple control mechanism and indicators to guide the user during the folding process. The machine should ensure uniform folding quality, smooth operation, and minimal human effort while remaining compact (within 1.5 cubic feet) and affordable (within ₹2500) for households, hostels, and small laundry services.
+Design a semi-automatic cloth folding machine that can receive a cloth, align it properly, perform sequential folding operations, and deliver neatly folded clothes. The system should include a simple control mechanism and indicators to guide the user during the folding process. The machine should ensure smooth operation, and minimal human effort while remaining compact within 1.5 cubic feet and affordable within ₹2500 for households, hostels, and small laundry services.
